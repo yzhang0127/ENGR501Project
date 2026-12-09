@@ -279,8 +279,8 @@ The following results are from the **latest repeated run of the `1 + degree` con
 
 | Metric | Published MemCoRe | This implementation |
 | --- | ---: | ---: |
-| Evidence recall | 62.22% | 53.00% |
-| Hit rate | 67.12% | 58.43% |
+| Evidence recall | 62.22% | 51.34% |
+| Hit rate | 67.12% | 56.48% |
 
 **Metric definitions:** *Hit rate* is the fraction of questions with annotated evidence for which at least one ground-truth source turn appears in the retrieved notes. *Evidence recall* measures the mean fraction of annotated evidence source turns recovered for eligible questions. Questions without annotated evidence are excluded from these retrieval metrics. The no-memory baseline has no retrieval metrics (N/A).
 
