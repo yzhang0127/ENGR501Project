@@ -1,0 +1,17 @@
+{
+  "architecture": "paper",
+  "implementation_version": "memcore-reproduction-v2",
+  "embed_model": "/scratch/st-li1210-1/yijun/ChatBot/src/pretrained_models/Qwen3-Embedding-0.6B",
+  "llm_model": "/scratch/st-li1210-1/yijun/ChatBot/src/pretrained_models/Qwen3-8B",
+  "lifecycle_tracking": "off",
+  "lifecycle_visibility": "off",
+  "lifecycle_ranking": "off",
+  "recent_tokens": 2000,
+  "evaluation_mode": "full-memory",
+  "sample": 8,
+  "max_questions": 0,
+  "max_iterations": 3,
+  "memory_tokens": 0,
+  "sessions": 0,
+  "max_input_turns": 0
+}

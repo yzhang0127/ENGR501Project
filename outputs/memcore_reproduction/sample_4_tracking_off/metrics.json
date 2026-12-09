@@ -1,0 +1,100 @@
+{
+  "sample": "conv-43",
+  "selected_sessions": [
+    "session_1",
+    "session_2",
+    "session_3",
+    "session_4",
+    "session_5",
+    "session_6",
+    "session_7",
+    "session_8",
+    "session_9",
+    "session_10",
+    "session_11",
+    "session_12",
+    "session_13",
+    "session_14",
+    "session_15",
+    "session_16",
+    "session_17",
+    "session_18",
+    "session_19",
+    "session_20",
+    "session_21",
+    "session_22",
+    "session_23",
+    "session_24",
+    "session_25",
+    "session_26",
+    "session_27",
+    "session_28",
+    "session_29"
+  ],
+  "old_turns": 680,
+  "questions": 242,
+  "evaluation_mode": "full-memory",
+  "lifecycle_tracking": "off",
+  "metrics": {
+    "no_memory": {
+      "count": 242,
+      "mean_token_f1": 0.26641414141414144,
+      "evidence_recall": null,
+      "hit_rate": null,
+      "mean_retrieved_tokens": 0.0
+    },
+    "memcore_off": {
+      "count": 242,
+      "mean_token_f1": 0.3662570558709865,
+      "evidence_recall": 0.5603305785123966,
+      "hit_rate": 0.6157024793388429,
+      "mean_retrieved_tokens": 2974.818181818182
+    }
+  },
+  "by_category": {
+    "no_memory": {
+      "1": {
+        "questions": 31,
+        "mean_token_f1": 0.0
+      },
+      "2": {
+        "questions": 26,
+        "mean_token_f1": 0.0
+      },
+      "3": {
+        "questions": 14,
+        "mean_token_f1": 0.0
+      },
+      "4": {
+        "questions": 107,
+        "mean_token_f1": 0.004413291796469367
+      },
+      "5": {
+        "questions": 64,
+        "mean_token_f1": 1.0
+      }
+    },
+    "memcore_off": {
+      "1": {
+        "questions": 31,
+        "mean_token_f1": 0.12861544416722684
+      },
+      "2": {
+        "questions": 26,
+        "mean_token_f1": 0.038461538461538464
+      },
+      "3": {
+        "questions": 14,
+        "mean_token_f1": 0.012987012987012988
+      },
+      "4": {
+        "questions": 107,
+        "mean_token_f1": 0.20061037915678986
+      },
+      "5": {
+        "questions": 64,
+        "mean_token_f1": 0.96875
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+torch
+transformers>=4.51
+accelerate
+sentence-transformers>=4.0
+huggingface_hub
+numpy
+networkx
+python-igraph
+leidenalg
+
+nltk

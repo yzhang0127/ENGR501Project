@@ -1,0 +1,90 @@
+{
+  "sample": "conv-26",
+  "selected_sessions": [
+    "session_1",
+    "session_2",
+    "session_3",
+    "session_4",
+    "session_5",
+    "session_6",
+    "session_7",
+    "session_8",
+    "session_9",
+    "session_10",
+    "session_11",
+    "session_12",
+    "session_13",
+    "session_14",
+    "session_15",
+    "session_16",
+    "session_17",
+    "session_18",
+    "session_19"
+  ],
+  "old_turns": 419,
+  "questions": 199,
+  "evaluation_mode": "full-memory",
+  "lifecycle_tracking": "off",
+  "metrics": {
+    "no_memory": {
+      "count": 199,
+      "mean_token_f1": 0.23917205072983969,
+      "evidence_recall": null,
+      "hit_rate": null,
+      "mean_retrieved_tokens": 0.0
+    },
+    "memcore_off": {
+      "count": 199,
+      "mean_token_f1": 0.3267330342479238,
+      "evidence_recall": 0.606175972927242,
+      "hit_rate": 0.649746192893401,
+      "mean_retrieved_tokens": 4180.70351758794
+    }
+  },
+  "by_category": {
+    "no_memory": {
+      "1": {
+        "questions": 32,
+        "mean_token_f1": 0.0
+      },
+      "2": {
+        "questions": 37,
+        "mean_token_f1": 0.0
+      },
+      "3": {
+        "questions": 13,
+        "mean_token_f1": 0.03296703296703297
+      },
+      "4": {
+        "questions": 70,
+        "mean_token_f1": 0.0023809523809523807
+      },
+      "5": {
+        "questions": 47,
+        "mean_token_f1": 1.0
+      }
+    },
+    "memcore_off": {
+      "1": {
+        "questions": 32,
+        "mean_token_f1": 0.14984499007936508
+      },
+      "2": {
+        "questions": 37,
+        "mean_token_f1": 0.06935946935946936
+      },
+      "3": {
+        "questions": 13,
+        "mean_token_f1": 0.05860805860805861
+      },
+      "4": {
+        "questions": 70,
+        "mean_token_f1": 0.21280898577988602
+      },
+      "5": {
+        "questions": 47,
+        "mean_token_f1": 0.8936170212765957
+      }
+    }
+  }
+}

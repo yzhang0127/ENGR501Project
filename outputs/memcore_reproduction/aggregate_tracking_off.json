@@ -1,0 +1,58 @@
+{
+  "sample_count": 10,
+  "total_predictions": 3972,
+  "conditions": {
+    "no_memory": {
+      "questions": 1986,
+      "mean_token_f1": 0.22596931105731843,
+      "by_category": {
+        "2": {
+          "questions": 321,
+          "mean_token_f1": 0.0004450378282153983
+        },
+        "3": {
+          "questions": 96,
+          "mean_token_f1": 0.010578416149068322
+        },
+        "1": {
+          "questions": 282,
+          "mean_token_f1": 0.0007092198581560284
+        },
+        "4": {
+          "questions": 841,
+          "mean_token_f1": 0.0016845025762980577
+        },
+        "5": {
+          "questions": 446,
+          "mean_token_f1": 1.0
+        }
+      }
+    },
+    "memcore_off": {
+      "questions": 1986,
+      "mean_token_f1": 0.32137948252391746,
+      "by_category": {
+        "2": {
+          "questions": 321,
+          "mean_token_f1": 0.04814834698012267
+        },
+        "3": {
+          "questions": 96,
+          "mean_token_f1": 0.03916895842343563
+        },
+        "1": {
+          "questions": 282,
+          "mean_token_f1": 0.13671885796241534
+        },
+        "4": {
+          "questions": 841,
+          "mean_token_f1": 0.19677656950990421
+        },
+        "5": {
+          "questions": 446,
+          "mean_token_f1": 0.9304932735426009
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Model weights and checkpoints
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+src/pretrained_models/
+
+data/locomo/
+
+# Local caches
+.cache/
+.cache_*/
+__pycache__/
+
+# Secrets
+.env.*
+*.pem
+*.key

@@ -1,0 +1,99 @@
+{
+  "sample": "conv-44",
+  "selected_sessions": [
+    "session_1",
+    "session_2",
+    "session_3",
+    "session_4",
+    "session_5",
+    "session_6",
+    "session_7",
+    "session_8",
+    "session_9",
+    "session_10",
+    "session_11",
+    "session_12",
+    "session_13",
+    "session_14",
+    "session_15",
+    "session_16",
+    "session_17",
+    "session_18",
+    "session_19",
+    "session_20",
+    "session_21",
+    "session_22",
+    "session_23",
+    "session_24",
+    "session_25",
+    "session_26",
+    "session_27",
+    "session_28"
+  ],
+  "old_turns": 675,
+  "questions": 158,
+  "evaluation_mode": "full-memory",
+  "lifecycle_tracking": "off",
+  "metrics": {
+    "no_memory": {
+      "count": 158,
+      "mean_token_f1": 0.2227848101265823,
+      "evidence_recall": null,
+      "hit_rate": null,
+      "mean_retrieved_tokens": 0.0
+    },
+    "memcore_off": {
+      "count": 158,
+      "mean_token_f1": 0.35007315694552427,
+      "evidence_recall": 0.5024261603375527,
+      "hit_rate": 0.5822784810126582,
+      "mean_retrieved_tokens": 3757.3227848101264
+    }
+  },
+  "by_category": {
+    "no_memory": {
+      "1": {
+        "questions": 30,
+        "mean_token_f1": 0.006666666666666667
+      },
+      "2": {
+        "questions": 24,
+        "mean_token_f1": 0.0
+      },
+      "3": {
+        "questions": 7,
+        "mean_token_f1": 0.0
+      },
+      "4": {
+        "questions": 62,
+        "mean_token_f1": 0.0
+      },
+      "5": {
+        "questions": 35,
+        "mean_token_f1": 1.0
+      }
+    },
+    "memcore_off": {
+      "1": {
+        "questions": 30,
+        "mean_token_f1": 0.1330850630850631
+      },
+      "2": {
+        "questions": 24,
+        "mean_token_f1": 0.027182539682539683
+      },
+      "3": {
+        "questions": 7,
+        "mean_token_f1": 0.008163265306122448
+      },
+      "4": {
+        "questions": 62,
+        "mean_token_f1": 0.28402392089221185
+      },
+      "5": {
+        "questions": 35,
+        "mean_token_f1": 0.9428571428571428
+      }
+    }
+  }
+}

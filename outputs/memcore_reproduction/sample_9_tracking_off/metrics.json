@@ -1,0 +1,101 @@
+{
+  "sample": "conv-50",
+  "selected_sessions": [
+    "session_1",
+    "session_2",
+    "session_3",
+    "session_4",
+    "session_5",
+    "session_6",
+    "session_7",
+    "session_8",
+    "session_9",
+    "session_10",
+    "session_11",
+    "session_12",
+    "session_13",
+    "session_14",
+    "session_15",
+    "session_16",
+    "session_17",
+    "session_18",
+    "session_19",
+    "session_20",
+    "session_21",
+    "session_22",
+    "session_23",
+    "session_24",
+    "session_25",
+    "session_26",
+    "session_27",
+    "session_28",
+    "session_29",
+    "session_30"
+  ],
+  "old_turns": 568,
+  "questions": 204,
+  "evaluation_mode": "full-memory",
+  "lifecycle_tracking": "off",
+  "metrics": {
+    "no_memory": {
+      "count": 204,
+      "mean_token_f1": 0.22549019607843138,
+      "evidence_recall": null,
+      "hit_rate": null,
+      "mean_retrieved_tokens": 0.0
+    },
+    "memcore_off": {
+      "count": 204,
+      "mean_token_f1": 0.2992797754547687,
+      "evidence_recall": 0.4946369636963696,
+      "hit_rate": 0.5445544554455446,
+      "mean_retrieved_tokens": 4499.990196078431
+    }
+  },
+  "by_category": {
+    "no_memory": {
+      "1": {
+        "questions": 32,
+        "mean_token_f1": 0.0
+      },
+      "2": {
+        "questions": 32,
+        "mean_token_f1": 0.0
+      },
+      "3": {
+        "questions": 7,
+        "mean_token_f1": 0.0
+      },
+      "4": {
+        "questions": 87,
+        "mean_token_f1": 0.0
+      },
+      "5": {
+        "questions": 46,
+        "mean_token_f1": 1.0
+      }
+    },
+    "memcore_off": {
+      "1": {
+        "questions": 32,
+        "mean_token_f1": 0.20518986280281754
+      },
+      "2": {
+        "questions": 32,
+        "mean_token_f1": 0.009615384615384616
+      },
+      "3": {
+        "questions": 7,
+        "mean_token_f1": 0.0
+      },
+      "4": {
+        "questions": 87,
+        "mean_token_f1": 0.17447478477460163
+      },
+      "5": {
+        "questions": 46,
+        "mean_token_f1": 0.8478260869565217
+      }
+    }
+  }
+}
